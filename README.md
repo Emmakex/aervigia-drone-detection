@@ -1,5 +1,14 @@
 # AERVIGIA
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** Passive airspace-awareness beta prototype with simulated observations; no live drone detection.
+>
+> **ES:** Prototipo beta de conciencia situacional pasiva del espacio aéreo, con observaciones simuladas y sin detección real en vivo.
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 **Drone Detection & Airspace Intelligence**
 
 AERVIGIA is an independent, hardware-agnostic software platform for **passive drone awareness, low-altitude airspace monitoring and incident management**. Its first release focuses on combining observations from authorized sources into a clear operational picture for human operators.
